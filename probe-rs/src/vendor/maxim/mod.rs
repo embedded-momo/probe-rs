@@ -20,6 +20,7 @@ impl Vendor for Maxim {
         // when adding support for additional MAX32xxx variants.
         let rom_bp = match chip.name.as_str() {
             "MAX32690" => Some(0x0000_FFF4),
+            "MAX32655" => Some(0x0000_06CC),
             _ => None,
         };
 
